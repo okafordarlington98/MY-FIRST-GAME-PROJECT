@@ -8,9 +8,11 @@ body {
 #board {
     width: 100vw;
     height: 100vh;
-    background-color: rgb(216, 197, 232);
+    background-color: rgb(27, 8, 44);
     position: relative;
     overflow: hidden;
+    background-image: url("background.jpg");
+    background-size: cover;
 }
 
 #player {
@@ -33,4 +35,6 @@ body {
 #page-gameover {
     text-align: center;
     background-color: rgb(216, 197, 232);
+    background-image: url("background.jpg");
+    background-size: cover;
 }

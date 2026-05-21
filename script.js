@@ -82,7 +82,7 @@ let obstacleArr = [];
 setInterval(() => {
     const newObstacle = new Obstacle()
     obstacleArr.push(newObstacle)
-}, 1000)
+}, 5000)
 
 
 setInterval(() => {

@@ -78,11 +78,18 @@ class Obstacle {
 const player = new Player()
 
 let obstacleArr = [];
+let score = 0;
 
 setInterval(() => {
     const newObstacle = new Obstacle()
     obstacleArr.push(newObstacle)
 }, 5000)
+
+ const scoreInterval = setInterval(() => {
+        score++;
+        document.getElementById("score").innerText =
+        `Score: ${score}`;
+ },1000);
 
 
 setInterval(() => {

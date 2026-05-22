@@ -12,17 +12,14 @@ Move player with arrow keys :)
 
 ## Demo
 
-
+https://okafordarlington98.github.io/MY-FIRST-GAME-PROJECT/
 
 
 ## Further Improvements
 
-- create a Game class
-- shooting
-- drop different things (prizes, different types of obstacles...)
-- count points
+- create a Game class (Players, Obstacles)
+- movement
+- drop different things (obstacles moving randomly)
 - improve game over
-- levels
-- multiple lives
-- allow moving the player up and down
-- allow diagonal movement (example: https://codepen.io/luisjunco/pen/yLZaoKN)
+- allow moving the player right and left
+- count scores
